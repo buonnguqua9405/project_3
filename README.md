@@ -24,3 +24,16 @@ python -B train.py --evaluate runs/v8-g1-s1/best.pt --dataset val_cogent_hard_r5
 - [Dataset v1](MO_HRL_gatv2/datasets/v1) lưu các trace validation và test cố định. Train sinh traffic theo seed.
 - Mỗi phiên có warmup.pt ở episode 8, best.pt, last.pt ở episode 200, log và kết quả baseline. [backup-ep48](MO_HRL_gatv2/runs/v8-g1-s1/backup-ep48) thuộc nhánh đầu đạt 50,87%. Khi tổng hợp nhánh tiếp tục, dùng bản ghi episode 48 sau cùng đạt 50,23%.
 - [Sáu báo cáo test](MO_HRL_gatv2/runs) và [biểu đồ](MO_HRL_gatv2/result/v8_test_figures.pdf) dùng v8 episode 96. [Thử nghiệm λ](MO_HRL_gatv2/runs/h1-lambda-pilot) lưu kết quả và log.
+
+## Khôi phục replay ở episode 200
+
+Hai file `resume.pt.gz` được quản lý bằng Git LFS. [Manifest](manifest.json) ghi SHA-256 của các file lưu trữ. [Checksum sau giải nén](resume-checksums.json) lấy từ hai file gốc. Chỉ mở checkpoint có nguồn tin cậy vì replay chứa đối tượng Python đã tuần tự hóa.
+
+Tại thư mục gốc repo, chạy các lệnh sau với Python 3.11 để khôi phục v8. Đổi `v8-g1-s1` thành `g1-s1` để lấy v7. Lệnh giải nén sẽ dừng nếu file đích đã tồn tại.
+
+```powershell
+git lfs pull --include="MO_HRL_gatv2/runs/v8-g1-s1/resume.pt.gz"
+python -c "import gzip, shutil, hashlib, json; p='MO_HRL_gatv2/runs/v8-g1-s1/resume.pt'; f=gzip.open(p+'.gz','rb'); out=open(p,'xb'); shutil.copyfileobj(f,out); out.close(); f.close(); assert hashlib.file_digest(open(p,'rb'),'sha256').hexdigest()==json.load(open('resume-checksums.json'))[p]['sha256']"
+```
+
+Hai phiên đã kết thúc. Bản resume lưu trạng thái cuối, gồm replay, khác với mốc tốt nhất của v8 ở episode 96. Dùng thư mục đầu ra mới khi huấn luyện phiên bản tiếp theo.
