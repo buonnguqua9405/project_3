@@ -1,0 +1,926 @@
+{
+  "fifo-delay": {
+    "accepted": 12961,
+    "requests": 40054,
+    "ar": 0.3235881559894143,
+    "accepted_from_20": 7388,
+    "requests_from_20": 24051,
+    "ar_from_20": 0.3071805746122822,
+    "episodes": [
+      {
+        "seed": 10000000,
+        "requests": 2537,
+        "accepted": 821,
+        "requests_from_20": 1512,
+        "accepted_from_20": 474,
+        "ar": 0.3236105636578636,
+        "ar_from_20": 0.3134920634920635
+      },
+      {
+        "seed": 10000001,
+        "requests": 2523,
+        "accepted": 787,
+        "requests_from_20": 1488,
+        "accepted_from_20": 450,
+        "ar": 0.3119302417756639,
+        "ar_from_20": 0.3024193548387097
+      },
+      {
+        "seed": 10000002,
+        "requests": 2576,
+        "accepted": 784,
+        "requests_from_20": 1540,
+        "accepted_from_20": 434,
+        "ar": 0.30434782608695654,
+        "ar_from_20": 0.2818181818181818
+      },
+      {
+        "seed": 10000003,
+        "requests": 2621,
+        "accepted": 839,
+        "requests_from_20": 1565,
+        "accepted_from_20": 488,
+        "ar": 0.3201068294544067,
+        "ar_from_20": 0.31182108626198085
+      },
+      {
+        "seed": 10000004,
+        "requests": 2465,
+        "accepted": 839,
+        "requests_from_20": 1523,
+        "accepted_from_20": 485,
+        "ar": 0.3403651115618661,
+        "ar_from_20": 0.3184504267892318
+      },
+      {
+        "seed": 10000005,
+        "requests": 2378,
+        "accepted": 806,
+        "requests_from_20": 1458,
+        "accepted_from_20": 459,
+        "ar": 0.3389402859545837,
+        "ar_from_20": 0.3148148148148148
+      },
+      {
+        "seed": 10000006,
+        "requests": 2407,
+        "accepted": 785,
+        "requests_from_20": 1447,
+        "accepted_from_20": 434,
+        "ar": 0.3261321146655588,
+        "ar_from_20": 0.29993089149965446
+      },
+      {
+        "seed": 10000007,
+        "requests": 2491,
+        "accepted": 792,
+        "requests_from_20": 1489,
+        "accepted_from_20": 454,
+        "ar": 0.3179446005620233,
+        "ar_from_20": 0.3049026192075218
+      },
+      {
+        "seed": 10000008,
+        "requests": 2437,
+        "accepted": 832,
+        "requests_from_20": 1469,
+        "accepted_from_20": 481,
+        "ar": 0.341403364792778,
+        "ar_from_20": 0.3274336283185841
+      },
+      {
+        "seed": 10000009,
+        "requests": 2430,
+        "accepted": 793,
+        "requests_from_20": 1483,
+        "accepted_from_20": 449,
+        "ar": 0.3263374485596708,
+        "ar_from_20": 0.30276466621712744
+      },
+      {
+        "seed": 10000010,
+        "requests": 2594,
+        "accepted": 841,
+        "requests_from_20": 1560,
+        "accepted_from_20": 485,
+        "ar": 0.32420971472629145,
+        "ar_from_20": 0.3108974358974359
+      },
+      {
+        "seed": 10000011,
+        "requests": 2595,
+        "accepted": 827,
+        "requests_from_20": 1524,
+        "accepted_from_20": 475,
+        "ar": 0.31868978805394993,
+        "ar_from_20": 0.31167979002624674
+      },
+      {
+        "seed": 10000012,
+        "requests": 2447,
+        "accepted": 816,
+        "requests_from_20": 1486,
+        "accepted_from_20": 468,
+        "ar": 0.33346955455659993,
+        "ar_from_20": 0.3149394347240915
+      },
+      {
+        "seed": 10000013,
+        "requests": 2488,
+        "accepted": 775,
+        "requests_from_20": 1528,
+        "accepted_from_20": 444,
+        "ar": 0.3114951768488746,
+        "ar_from_20": 0.2905759162303665
+      },
+      {
+        "seed": 10000014,
+        "requests": 2600,
+        "accepted": 826,
+        "requests_from_20": 1550,
+        "accepted_from_20": 458,
+        "ar": 0.3176923076923077,
+        "ar_from_20": 0.2954838709677419
+      },
+      {
+        "seed": 10000015,
+        "requests": 2465,
+        "accepted": 798,
+        "requests_from_20": 1429,
+        "accepted_from_20": 450,
+        "ar": 0.3237322515212982,
+        "ar_from_20": 0.31490552834149754
+      }
+    ]
+  },
+  "fifo-balance": {
+    "accepted": 14439,
+    "requests": 40054,
+    "ar": 0.360488340740001,
+    "accepted_from_20": 8107,
+    "requests_from_20": 24051,
+    "ar_from_20": 0.3370753814810195,
+    "episodes": [
+      {
+        "seed": 10000000,
+        "requests": 2537,
+        "accepted": 914,
+        "requests_from_20": 1512,
+        "accepted_from_20": 512,
+        "ar": 0.3602680331099724,
+        "ar_from_20": 0.3386243386243386
+      },
+      {
+        "seed": 10000001,
+        "requests": 2523,
+        "accepted": 874,
+        "requests_from_20": 1488,
+        "accepted_from_20": 481,
+        "ar": 0.34641300039635353,
+        "ar_from_20": 0.323252688172043
+      },
+      {
+        "seed": 10000002,
+        "requests": 2576,
+        "accepted": 900,
+        "requests_from_20": 1540,
+        "accepted_from_20": 495,
+        "ar": 0.34937888198757766,
+        "ar_from_20": 0.32142857142857145
+      },
+      {
+        "seed": 10000003,
+        "requests": 2621,
+        "accepted": 921,
+        "requests_from_20": 1565,
+        "accepted_from_20": 512,
+        "ar": 0.3513925982449447,
+        "ar_from_20": 0.3271565495207668
+      },
+      {
+        "seed": 10000004,
+        "requests": 2465,
+        "accepted": 933,
+        "requests_from_20": 1523,
+        "accepted_from_20": 541,
+        "ar": 0.37849898580121705,
+        "ar_from_20": 0.3552199606040709
+      },
+      {
+        "seed": 10000005,
+        "requests": 2378,
+        "accepted": 916,
+        "requests_from_20": 1458,
+        "accepted_from_20": 516,
+        "ar": 0.38519764507989906,
+        "ar_from_20": 0.35390946502057613
+      },
+      {
+        "seed": 10000006,
+        "requests": 2407,
+        "accepted": 880,
+        "requests_from_20": 1447,
+        "accepted_from_20": 480,
+        "ar": 0.3656003323639385,
+        "ar_from_20": 0.331720801658604
+      },
+      {
+        "seed": 10000007,
+        "requests": 2491,
+        "accepted": 902,
+        "requests_from_20": 1489,
+        "accepted_from_20": 518,
+        "ar": 0.36210357286230427,
+        "ar_from_20": 0.3478844862323707
+      },
+      {
+        "seed": 10000008,
+        "requests": 2437,
+        "accepted": 920,
+        "requests_from_20": 1469,
+        "accepted_from_20": 519,
+        "ar": 0.3775133360689372,
+        "ar_from_20": 0.35330156569094623
+      },
+      {
+        "seed": 10000009,
+        "requests": 2430,
+        "accepted": 873,
+        "requests_from_20": 1483,
+        "accepted_from_20": 484,
+        "ar": 0.3592592592592593,
+        "ar_from_20": 0.3263654753877276
+      },
+      {
+        "seed": 10000010,
+        "requests": 2594,
+        "accepted": 937,
+        "requests_from_20": 1560,
+        "accepted_from_20": 529,
+        "ar": 0.36121819583654585,
+        "ar_from_20": 0.3391025641025641
+      },
+      {
+        "seed": 10000011,
+        "requests": 2595,
+        "accepted": 898,
+        "requests_from_20": 1524,
+        "accepted_from_20": 511,
+        "ar": 0.34605009633911366,
+        "ar_from_20": 0.3353018372703412
+      },
+      {
+        "seed": 10000012,
+        "requests": 2447,
+        "accepted": 914,
+        "requests_from_20": 1486,
+        "accepted_from_20": 511,
+        "ar": 0.37351859419697586,
+        "ar_from_20": 0.34387617765814266
+      },
+      {
+        "seed": 10000013,
+        "requests": 2488,
+        "accepted": 864,
+        "requests_from_20": 1528,
+        "accepted_from_20": 497,
+        "ar": 0.34726688102893893,
+        "ar_from_20": 0.325261780104712
+      },
+      {
+        "seed": 10000014,
+        "requests": 2600,
+        "accepted": 912,
+        "requests_from_20": 1550,
+        "accepted_from_20": 509,
+        "ar": 0.3507692307692308,
+        "ar_from_20": 0.32838709677419353
+      },
+      {
+        "seed": 10000015,
+        "requests": 2465,
+        "accepted": 881,
+        "requests_from_20": 1429,
+        "accepted_from_20": 492,
+        "ar": 0.35740365111561867,
+        "ar_from_20": 0.344296710986704
+      }
+    ]
+  },
+  "small-delay": {
+    "accepted": 17079,
+    "requests": 40054,
+    "ar": 0.4263993608628352,
+    "accepted_from_20": 10166,
+    "requests_from_20": 24051,
+    "ar_from_20": 0.42268512743752856,
+    "episodes": [
+      {
+        "seed": 10000000,
+        "requests": 2537,
+        "accepted": 1107,
+        "requests_from_20": 1512,
+        "accepted_from_20": 645,
+        "ar": 0.436342136381553,
+        "ar_from_20": 0.42658730158730157
+      },
+      {
+        "seed": 10000001,
+        "requests": 2523,
+        "accepted": 1068,
+        "requests_from_20": 1488,
+        "accepted_from_20": 654,
+        "ar": 0.4233055885850178,
+        "ar_from_20": 0.43951612903225806
+      },
+      {
+        "seed": 10000002,
+        "requests": 2576,
+        "accepted": 1066,
+        "requests_from_20": 1540,
+        "accepted_from_20": 617,
+        "ar": 0.4138198757763975,
+        "ar_from_20": 0.40064935064935064
+      },
+      {
+        "seed": 10000003,
+        "requests": 2621,
+        "accepted": 1111,
+        "requests_from_20": 1565,
+        "accepted_from_20": 657,
+        "ar": 0.42388401373521556,
+        "ar_from_20": 0.41980830670926517
+      },
+      {
+        "seed": 10000004,
+        "requests": 2465,
+        "accepted": 1075,
+        "requests_from_20": 1523,
+        "accepted_from_20": 635,
+        "ar": 0.43610547667342797,
+        "ar_from_20": 0.4169402495075509
+      },
+      {
+        "seed": 10000005,
+        "requests": 2378,
+        "accepted": 1032,
+        "requests_from_20": 1458,
+        "accepted_from_20": 622,
+        "ar": 0.4339781328847771,
+        "ar_from_20": 0.42661179698216734
+      },
+      {
+        "seed": 10000006,
+        "requests": 2407,
+        "accepted": 1035,
+        "requests_from_20": 1447,
+        "accepted_from_20": 603,
+        "ar": 0.4299958454507686,
+        "ar_from_20": 0.41672425708362126
+      },
+      {
+        "seed": 10000007,
+        "requests": 2491,
+        "accepted": 1038,
+        "requests_from_20": 1489,
+        "accepted_from_20": 608,
+        "ar": 0.4167001204335608,
+        "ar_from_20": 0.4083277367360645
+      },
+      {
+        "seed": 10000008,
+        "requests": 2437,
+        "accepted": 1065,
+        "requests_from_20": 1469,
+        "accepted_from_20": 647,
+        "ar": 0.4370127205580632,
+        "ar_from_20": 0.4404356705241661
+      },
+      {
+        "seed": 10000009,
+        "requests": 2430,
+        "accepted": 1043,
+        "requests_from_20": 1483,
+        "accepted_from_20": 617,
+        "ar": 0.42921810699588475,
+        "ar_from_20": 0.4160485502360081
+      },
+      {
+        "seed": 10000010,
+        "requests": 2594,
+        "accepted": 1108,
+        "requests_from_20": 1560,
+        "accepted_from_20": 676,
+        "ar": 0.4271395528141866,
+        "ar_from_20": 0.43333333333333335
+      },
+      {
+        "seed": 10000011,
+        "requests": 2595,
+        "accepted": 1098,
+        "requests_from_20": 1524,
+        "accepted_from_20": 657,
+        "ar": 0.423121387283237,
+        "ar_from_20": 0.4311023622047244
+      },
+      {
+        "seed": 10000012,
+        "requests": 2447,
+        "accepted": 1037,
+        "requests_from_20": 1486,
+        "accepted_from_20": 610,
+        "ar": 0.42378422558234574,
+        "ar_from_20": 0.4104979811574697
+      },
+      {
+        "seed": 10000013,
+        "requests": 2488,
+        "accepted": 1057,
+        "requests_from_20": 1528,
+        "accepted_from_20": 653,
+        "ar": 0.42483922829581994,
+        "ar_from_20": 0.4273560209424084
+      },
+      {
+        "seed": 10000014,
+        "requests": 2600,
+        "accepted": 1093,
+        "requests_from_20": 1550,
+        "accepted_from_20": 638,
+        "ar": 0.4203846153846154,
+        "ar_from_20": 0.41161290322580646
+      },
+      {
+        "seed": 10000015,
+        "requests": 2465,
+        "accepted": 1046,
+        "requests_from_20": 1429,
+        "accepted_from_20": 627,
+        "ar": 0.4243407707910751,
+        "ar_from_20": 0.43876836948915326
+      }
+    ]
+  },
+  "small-balance": {
+    "accepted": 18204,
+    "requests": 40054,
+    "ar": 0.4544864433015429,
+    "accepted_from_20": 10723,
+    "requests_from_20": 24051,
+    "ar_from_20": 0.44584424764043074,
+    "episodes": [
+      {
+        "seed": 10000000,
+        "requests": 2537,
+        "accepted": 1167,
+        "requests_from_20": 1512,
+        "accepted_from_20": 687,
+        "ar": 0.4599921166732361,
+        "ar_from_20": 0.45436507936507936
+      },
+      {
+        "seed": 10000001,
+        "requests": 2523,
+        "accepted": 1129,
+        "requests_from_20": 1488,
+        "accepted_from_20": 656,
+        "ar": 0.447483154974237,
+        "ar_from_20": 0.44086021505376344
+      },
+      {
+        "seed": 10000002,
+        "requests": 2576,
+        "accepted": 1111,
+        "requests_from_20": 1540,
+        "accepted_from_20": 649,
+        "ar": 0.4312888198757764,
+        "ar_from_20": 0.42142857142857143
+      },
+      {
+        "seed": 10000003,
+        "requests": 2621,
+        "accepted": 1169,
+        "requests_from_20": 1565,
+        "accepted_from_20": 690,
+        "ar": 0.4460129721480351,
+        "ar_from_20": 0.44089456869009586
+      },
+      {
+        "seed": 10000004,
+        "requests": 2465,
+        "accepted": 1164,
+        "requests_from_20": 1523,
+        "accepted_from_20": 697,
+        "ar": 0.472210953346856,
+        "ar_from_20": 0.4576493762311228
+      },
+      {
+        "seed": 10000005,
+        "requests": 2378,
+        "accepted": 1095,
+        "requests_from_20": 1458,
+        "accepted_from_20": 645,
+        "ar": 0.46047098402018505,
+        "ar_from_20": 0.44238683127572015
+      },
+      {
+        "seed": 10000006,
+        "requests": 2407,
+        "accepted": 1113,
+        "requests_from_20": 1447,
+        "accepted_from_20": 650,
+        "ar": 0.4624013294557541,
+        "ar_from_20": 0.44920525224602625
+      },
+      {
+        "seed": 10000007,
+        "requests": 2491,
+        "accepted": 1124,
+        "requests_from_20": 1489,
+        "accepted_from_20": 665,
+        "ar": 0.45122440786832596,
+        "ar_from_20": 0.44660846205507054
+      },
+      {
+        "seed": 10000008,
+        "requests": 2437,
+        "accepted": 1128,
+        "requests_from_20": 1469,
+        "accepted_from_20": 667,
+        "ar": 0.4628641772671317,
+        "ar_from_20": 0.4540503744043567
+      },
+      {
+        "seed": 10000009,
+        "requests": 2430,
+        "accepted": 1128,
+        "requests_from_20": 1483,
+        "accepted_from_20": 669,
+        "ar": 0.4641975308641975,
+        "ar_from_20": 0.45111260957518545
+      },
+      {
+        "seed": 10000010,
+        "requests": 2594,
+        "accepted": 1182,
+        "requests_from_20": 1560,
+        "accepted_from_20": 703,
+        "ar": 0.4556669236700077,
+        "ar_from_20": 0.45064102564102565
+      },
+      {
+        "seed": 10000011,
+        "requests": 2595,
+        "accepted": 1158,
+        "requests_from_20": 1524,
+        "accepted_from_20": 686,
+        "ar": 0.446242774566474,
+        "ar_from_20": 0.45013123359580054
+      },
+      {
+        "seed": 10000012,
+        "requests": 2447,
+        "accepted": 1119,
+        "requests_from_20": 1486,
+        "accepted_from_20": 643,
+        "ar": 0.4572946465059256,
+        "ar_from_20": 0.4327052489905787
+      },
+      {
+        "seed": 10000013,
+        "requests": 2488,
+        "accepted": 1116,
+        "requests_from_20": 1528,
+        "accepted_from_20": 665,
+        "ar": 0.44855305466237944,
+        "ar_from_20": 0.4352094240837696
+      },
+      {
+        "seed": 10000014,
+        "requests": 2600,
+        "accepted": 1174,
+        "requests_from_20": 1550,
+        "accepted_from_20": 686,
+        "ar": 0.45153846153846156,
+        "ar_from_20": 0.4425806451612903
+      },
+      {
+        "seed": 10000015,
+        "requests": 2465,
+        "accepted": 1127,
+        "requests_from_20": 1429,
+        "accepted_from_20": 665,
+        "ar": 0.45720081135902635,
+        "ar_from_20": 0.4653603918824353
+      }
+    ]
+  },
+  "small-delay-stop": {
+    "accepted": 17354,
+    "requests": 40054,
+    "ar": 0.4332650921256304,
+    "accepted_from_20": 10223,
+    "requests_from_20": 24051,
+    "ar_from_20": 0.4250550912643965,
+    "episodes": [
+      {
+        "seed": 10000000,
+        "requests": 2537,
+        "accepted": 1107,
+        "requests_from_20": 1512,
+        "accepted_from_20": 634,
+        "ar": 0.436342136381553,
+        "ar_from_20": 0.4193121693121693
+      },
+      {
+        "seed": 10000001,
+        "requests": 2523,
+        "accepted": 1071,
+        "requests_from_20": 1488,
+        "accepted_from_20": 627,
+        "ar": 0.4244946492271106,
+        "ar_from_20": 0.4213709677419355
+      },
+      {
+        "seed": 10000002,
+        "requests": 2576,
+        "accepted": 1087,
+        "requests_from_20": 1540,
+        "accepted_from_20": 630,
+        "ar": 0.421972049689441,
+        "ar_from_20": 0.4090909090909091
+      },
+      {
+        "seed": 10000003,
+        "requests": 2621,
+        "accepted": 1114,
+        "requests_from_20": 1565,
+        "accepted_from_20": 670,
+        "ar": 0.4250286150324304,
+        "ar_from_20": 0.4281150159744409
+      },
+      {
+        "seed": 10000004,
+        "requests": 2465,
+        "accepted": 1074,
+        "requests_from_20": 1523,
+        "accepted_from_20": 642,
+        "ar": 0.43569979716024343,
+        "ar_from_20": 0.42153644123440576
+      },
+      {
+        "seed": 10000005,
+        "requests": 2378,
+        "accepted": 1029,
+        "requests_from_20": 1458,
+        "accepted_from_20": 614,
+        "ar": 0.4327165685449958,
+        "ar_from_20": 0.42112482853223593
+      },
+      {
+        "seed": 10000006,
+        "requests": 2407,
+        "accepted": 1050,
+        "requests_from_20": 1447,
+        "accepted_from_20": 616,
+        "ar": 0.4362276692978812,
+        "ar_from_20": 0.4257083621285418
+      },
+      {
+        "seed": 10000007,
+        "requests": 2491,
+        "accepted": 1083,
+        "requests_from_20": 1489,
+        "accepted_from_20": 654,
+        "ar": 0.4347651545564031,
+        "ar_from_20": 0.4392209536601746
+      },
+      {
+        "seed": 10000008,
+        "requests": 2437,
+        "accepted": 1077,
+        "requests_from_20": 1469,
+        "accepted_from_20": 632,
+        "ar": 0.4419368075502667,
+        "ar_from_20": 0.43022464261402316
+      },
+      {
+        "seed": 10000009,
+        "requests": 2430,
+        "accepted": 1070,
+        "requests_from_20": 1483,
+        "accepted_from_20": 647,
+        "ar": 0.4403292181069959,
+        "ar_from_20": 0.43627781523937964
+      },
+      {
+        "seed": 10000010,
+        "requests": 2594,
+        "accepted": 1127,
+        "requests_from_20": 1560,
+        "accepted_from_20": 667,
+        "ar": 0.4344641480339244,
+        "ar_from_20": 0.42756410256410254
+      },
+      {
+        "seed": 10000011,
+        "requests": 2595,
+        "accepted": 1125,
+        "requests_from_20": 1524,
+        "accepted_from_20": 642,
+        "ar": 0.43352601156069365,
+        "ar_from_20": 0.421259842519685
+      },
+      {
+        "seed": 10000012,
+        "requests": 2447,
+        "accepted": 1066,
+        "requests_from_20": 1486,
+        "accepted_from_20": 619,
+        "ar": 0.4356354720065386,
+        "ar_from_20": 0.4165545087483176
+      },
+      {
+        "seed": 10000013,
+        "requests": 2488,
+        "accepted": 1076,
+        "requests_from_20": 1528,
+        "accepted_from_20": 650,
+        "ar": 0.432475884244373,
+        "ar_from_20": 0.42539267015706805
+      },
+      {
+        "seed": 10000014,
+        "requests": 2600,
+        "accepted": 1138,
+        "requests_from_20": 1550,
+        "accepted_from_20": 658,
+        "ar": 0.4376923076923077,
+        "ar_from_20": 0.42451612903225805
+      },
+      {
+        "seed": 10000015,
+        "requests": 2465,
+        "accepted": 1060,
+        "requests_from_20": 1429,
+        "accepted_from_20": 621,
+        "ar": 0.4300202839756592,
+        "ar_from_20": 0.4345696291112666
+      }
+    ]
+  },
+  "small-balance-stop": {
+    "accepted": 19598,
+    "requests": 40054,
+    "ar": 0.48928945923003947,
+    "accepted_from_20": 11510,
+    "requests_from_20": 24051,
+    "ar_from_20": 0.47856637977630867,
+    "episodes": [
+      {
+        "seed": 10000000,
+        "requests": 2537,
+        "accepted": 1249,
+        "requests_from_20": 1512,
+        "accepted_from_20": 718,
+        "ar": 0.492313756405203,
+        "ar_from_20": 0.4748677248677249
+      },
+      {
+        "seed": 10000001,
+        "requests": 2523,
+        "accepted": 1205,
+        "requests_from_20": 1488,
+        "accepted_from_20": 712,
+        "ar": 0.47760602457391993,
+        "ar_from_20": 0.478494623655914
+      },
+      {
+        "seed": 10000002,
+        "requests": 2576,
+        "accepted": 1228,
+        "requests_from_20": 1540,
+        "accepted_from_20": 700,
+        "ar": 0.4767080745341615,
+        "ar_from_20": 0.45454545454545453
+      },
+      {
+        "seed": 10000003,
+        "requests": 2621,
+        "accepted": 1248,
+        "requests_from_20": 1565,
+        "accepted_from_20": 728,
+        "ar": 0.4761541396413583,
+        "ar_from_20": 0.46517571884984027
+      },
+      {
+        "seed": 10000004,
+        "requests": 2465,
+        "accepted": 1243,
+        "requests_from_20": 1523,
+        "accepted_from_20": 747,
+        "ar": 0.5042596348884382,
+        "ar_from_20": 0.49047931713722914
+      },
+      {
+        "seed": 10000005,
+        "requests": 2378,
+        "accepted": 1157,
+        "requests_from_20": 1458,
+        "accepted_from_20": 691,
+        "ar": 0.48654331370899917,
+        "ar_from_20": 0.4739368998628258
+      },
+      {
+        "seed": 10000006,
+        "requests": 2407,
+        "accepted": 1208,
+        "requests_from_20": 1447,
+        "accepted_from_20": 707,
+        "ar": 0.5018695471541338,
+        "ar_from_20": 0.48859709744298546
+      },
+      {
+        "seed": 10000007,
+        "requests": 2491,
+        "accepted": 1209,
+        "requests_from_20": 1489,
+        "accepted_from_20": 724,
+        "ar": 0.4853472501003613,
+        "ar_from_20": 0.4862323707186031
+      },
+      {
+        "seed": 10000008,
+        "requests": 2437,
+        "accepted": 1226,
+        "requests_from_20": 1469,
+        "accepted_from_20": 721,
+        "ar": 0.5030775543701272,
+        "ar_from_20": 0.49081007488087136
+      },
+      {
+        "seed": 10000009,
+        "requests": 2430,
+        "accepted": 1203,
+        "requests_from_20": 1483,
+        "accepted_from_20": 723,
+        "ar": 0.49506172839506174,
+        "ar_from_20": 0.4875252865812542
+      },
+      {
+        "seed": 10000010,
+        "requests": 2594,
+        "accepted": 1278,
+        "requests_from_20": 1560,
+        "accepted_from_20": 757,
+        "ar": 0.4926754047802621,
+        "ar_from_20": 0.48525641025641025
+      },
+      {
+        "seed": 10000011,
+        "requests": 2595,
+        "accepted": 1259,
+        "requests_from_20": 1524,
+        "accepted_from_20": 722,
+        "ar": 0.48516377649325626,
+        "ar_from_20": 0.473753280839895
+      },
+      {
+        "seed": 10000012,
+        "requests": 2447,
+        "accepted": 1189,
+        "requests_from_20": 1486,
+        "accepted_from_20": 695,
+        "ar": 0.48590110339190845,
+        "ar_from_20": 0.4676985195154778
+      },
+      {
+        "seed": 10000013,
+        "requests": 2488,
+        "accepted": 1203,
+        "requests_from_20": 1528,
+        "accepted_from_20": 716,
+        "ar": 0.48352090032154343,
+        "ar_from_20": 0.468586387434555
+      },
+      {
+        "seed": 10000014,
+        "requests": 2600,
+        "accepted": 1275,
+        "requests_from_20": 1550,
+        "accepted_from_20": 738,
+        "ar": 0.49038461538461536,
+        "ar_from_20": 0.4761290322580645
+      },
+      {
+        "seed": 10000015,
+        "requests": 2465,
+        "accepted": 1218,
+        "requests_from_20": 1429,
+        "accepted_from_20": 711,
+        "ar": 0.49411764705882355,
+        "ar_from_20": 0.49755073477956613
+      }
+    ]
+  }
+}

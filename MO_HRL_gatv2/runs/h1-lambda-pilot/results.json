@@ -1,0 +1,563 @@
+{
+  "checkpoint": "runs\\v8-g1-s1\\best.pt",
+  "checkpoint_sha256": "04cd94f5f35fdee5781694b9ef867ada34bd4264af55cd181608c67d5f4935b1",
+  "completed": 96,
+  "validation_sha256": "37f9fdc740069ca74e35e712d690733beaff9db3424737e4bfd0d804e66f1abb",
+  "train_seeds": [
+    30100200,
+    30100201,
+    30100202,
+    30100203,
+    30100204,
+    30100205,
+    30100206,
+    30100207
+  ],
+  "prefix": 5,
+  "samples": 1000,
+  "updates": 100,
+  "epsilon": 0.3,
+  "batch": 64,
+  "branches": {
+    "1.0": {
+      "ar": 0.6827067669172933,
+      "accepted": 2724,
+      "requests": 3990,
+      "episodes": [
+        {
+          "seed": 10000000,
+          "requests": 252,
+          "accepted": 176,
+          "ar": 0.6984126984126984,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000001,
+          "requests": 249,
+          "accepted": 170,
+          "ar": 0.6827309236947792,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000002,
+          "requests": 254,
+          "accepted": 174,
+          "ar": 0.6850393700787402,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000003,
+          "requests": 285,
+          "accepted": 197,
+          "ar": 0.6912280701754386,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000004,
+          "requests": 215,
+          "accepted": 152,
+          "ar": 0.7069767441860465,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000005,
+          "requests": 242,
+          "accepted": 158,
+          "ar": 0.6528925619834711,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000006,
+          "requests": 236,
+          "accepted": 168,
+          "ar": 0.711864406779661,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000007,
+          "requests": 258,
+          "accepted": 175,
+          "ar": 0.6782945736434108,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000008,
+          "requests": 269,
+          "accepted": 176,
+          "ar": 0.654275092936803,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000009,
+          "requests": 224,
+          "accepted": 156,
+          "ar": 0.6964285714285714,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000010,
+          "requests": 260,
+          "accepted": 168,
+          "ar": 0.6461538461538462,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000011,
+          "requests": 266,
+          "accepted": 175,
+          "ar": 0.6578947368421053,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000012,
+          "requests": 254,
+          "accepted": 180,
+          "ar": 0.7086614173228346,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000013,
+          "requests": 238,
+          "accepted": 158,
+          "ar": 0.6638655462184874,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000014,
+          "requests": 240,
+          "accepted": 176,
+          "ar": 0.7333333333333333,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000015,
+          "requests": 248,
+          "accepted": 165,
+          "ar": 0.6653225806451613,
+          "ar_from_20": null
+        }
+      ],
+      "rollout_h1": {
+        "decisions": 3424,
+        "small_first_match_rate": 0.9505395683453237,
+        "selected_score_ratio": 1.0003219620644046,
+        "stop_agreement_rate": 0.9944509345794392,
+        "rule_match_rate": 0.9462616822429907,
+        "raw_advantage_std": 9.35967869730112e-05,
+        "prior_advantage_std": 0.009763903116478767,
+        "residual_advantage_std": 9.320685051738382e-05,
+        "raw_advantage_abs_mean": 8.132838603507583e-05,
+        "residual_saturation": 0.0,
+        "stop_saturation": 0.0,
+        "residual_grad_mean": 0.9971905157670217
+      },
+      "paired": {
+        "n": 16,
+        "wins": 0,
+        "pooled_pp": -0.6766917293233088,
+        "mean_pp": -0.6702088968618944,
+        "se_pp": 0.15017173698286757
+      }
+    },
+    "0.1": {
+      "ar": 0.6691729323308271,
+      "accepted": 2670,
+      "requests": 3990,
+      "episodes": [
+        {
+          "seed": 10000000,
+          "requests": 252,
+          "accepted": 175,
+          "ar": 0.6944444444444444,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000001,
+          "requests": 249,
+          "accepted": 168,
+          "ar": 0.6746987951807228,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000002,
+          "requests": 254,
+          "accepted": 169,
+          "ar": 0.6653543307086615,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000003,
+          "requests": 285,
+          "accepted": 192,
+          "ar": 0.6736842105263158,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000004,
+          "requests": 215,
+          "accepted": 148,
+          "ar": 0.6883720930232559,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000005,
+          "requests": 242,
+          "accepted": 152,
+          "ar": 0.628099173553719,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000006,
+          "requests": 236,
+          "accepted": 167,
+          "ar": 0.7076271186440678,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000007,
+          "requests": 258,
+          "accepted": 174,
+          "ar": 0.6744186046511628,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000008,
+          "requests": 269,
+          "accepted": 176,
+          "ar": 0.654275092936803,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000009,
+          "requests": 224,
+          "accepted": 154,
+          "ar": 0.6875,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000010,
+          "requests": 260,
+          "accepted": 162,
+          "ar": 0.6230769230769231,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000011,
+          "requests": 266,
+          "accepted": 174,
+          "ar": 0.6541353383458647,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000012,
+          "requests": 254,
+          "accepted": 177,
+          "ar": 0.6968503937007874,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000013,
+          "requests": 238,
+          "accepted": 150,
+          "ar": 0.6302521008403361,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000014,
+          "requests": 240,
+          "accepted": 171,
+          "ar": 0.7125,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000015,
+          "requests": 248,
+          "accepted": 161,
+          "ar": 0.6491935483870968,
+          "ar_from_20": null
+        }
+      ],
+      "rollout_h1": {
+        "decisions": 3323,
+        "small_first_match_rate": 0.8328699413036762,
+        "selected_score_ratio": 1.006074197726151,
+        "stop_agreement_rate": 0.9825458922660246,
+        "rule_match_rate": 0.8200421306048751,
+        "raw_advantage_std": 0.000522395384859413,
+        "prior_advantage_std": 0.009815904069406026,
+        "residual_advantage_std": 0.00047523717030670113,
+        "raw_advantage_abs_mean": 0.00041616348009231176,
+        "residual_saturation": 0.0,
+        "stop_saturation": 0.0,
+        "residual_grad_mean": 0.9379263901897914
+      },
+      "paired": {
+        "n": 16,
+        "wins": 0,
+        "pooled_pp": -2.0300751879699264,
+        "mean_pp": -2.038285808207065,
+        "se_pp": 0.23909887652408895
+      }
+    },
+    "0.01": {
+      "ar": 0.6463659147869674,
+      "accepted": 2579,
+      "requests": 3990,
+      "episodes": [
+        {
+          "seed": 10000000,
+          "requests": 252,
+          "accepted": 169,
+          "ar": 0.6706349206349206,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000001,
+          "requests": 249,
+          "accepted": 164,
+          "ar": 0.6586345381526104,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000002,
+          "requests": 254,
+          "accepted": 162,
+          "ar": 0.6377952755905512,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000003,
+          "requests": 285,
+          "accepted": 189,
+          "ar": 0.6631578947368421,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000004,
+          "requests": 215,
+          "accepted": 144,
+          "ar": 0.6697674418604651,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000005,
+          "requests": 242,
+          "accepted": 145,
+          "ar": 0.5991735537190083,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000006,
+          "requests": 236,
+          "accepted": 160,
+          "ar": 0.6779661016949152,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000007,
+          "requests": 258,
+          "accepted": 169,
+          "ar": 0.6550387596899225,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000008,
+          "requests": 269,
+          "accepted": 165,
+          "ar": 0.6133828996282528,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000009,
+          "requests": 224,
+          "accepted": 148,
+          "ar": 0.6607142857142857,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000010,
+          "requests": 260,
+          "accepted": 161,
+          "ar": 0.6192307692307693,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000011,
+          "requests": 266,
+          "accepted": 164,
+          "ar": 0.6165413533834586,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000012,
+          "requests": 254,
+          "accepted": 169,
+          "ar": 0.6653543307086615,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000013,
+          "requests": 238,
+          "accepted": 145,
+          "ar": 0.6092436974789915,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000014,
+          "requests": 240,
+          "accepted": 165,
+          "ar": 0.6875,
+          "ar_from_20": null
+        },
+        {
+          "seed": 10000015,
+          "requests": 248,
+          "accepted": 160,
+          "ar": 0.6451612903225806,
+          "ar_from_20": null
+        }
+      ],
+      "rollout_h1": {
+        "decisions": 3243,
+        "small_first_match_rate": 0.7182250396196513,
+        "selected_score_ratio": 1.0218465000249315,
+        "stop_agreement_rate": 0.9756398396546407,
+        "rule_match_rate": 0.7018193031144002,
+        "raw_advantage_std": 0.0014569997613229527,
+        "prior_advantage_std": 0.009889950573724653,
+        "residual_advantage_std": 0.001070170092241074,
+        "raw_advantage_abs_mean": 0.0012849595356553684,
+        "residual_saturation": 0.01438609402652929,
+        "stop_saturation": 0.0018501387604070306,
+        "residual_grad_mean": 0.677710478647847
+      },
+      "paired": {
+        "n": 16,
+        "wins": 0,
+        "pooled_pp": -4.310776942355899,
+        "mean_pp": -4.3206924049191,
+        "se_pp": 0.34816562709683313
+      }
+    }
+  },
+  "V2": {
+    "ar": 0.6894736842105263,
+    "accepted": 2751,
+    "requests": 3990,
+    "episodes": [
+      {
+        "seed": 10000000,
+        "requests": 252,
+        "accepted": 178,
+        "ar": 0.7063492063492064,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000001,
+        "requests": 249,
+        "accepted": 170,
+        "ar": 0.6827309236947792,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000002,
+        "requests": 254,
+        "accepted": 174,
+        "ar": 0.6850393700787402,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000003,
+        "requests": 285,
+        "accepted": 199,
+        "ar": 0.6982456140350877,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000004,
+        "requests": 215,
+        "accepted": 154,
+        "ar": 0.7162790697674418,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000005,
+        "requests": 242,
+        "accepted": 161,
+        "ar": 0.6652892561983471,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000006,
+        "requests": 236,
+        "accepted": 170,
+        "ar": 0.7203389830508474,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000007,
+        "requests": 258,
+        "accepted": 176,
+        "ar": 0.6821705426356589,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000008,
+        "requests": 269,
+        "accepted": 181,
+        "ar": 0.6728624535315985,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000009,
+        "requests": 224,
+        "accepted": 157,
+        "ar": 0.7008928571428571,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000010,
+        "requests": 260,
+        "accepted": 169,
+        "ar": 0.65,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000011,
+        "requests": 266,
+        "accepted": 180,
+        "ar": 0.6766917293233082,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000012,
+        "requests": 254,
+        "accepted": 180,
+        "ar": 0.7086614173228346,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000013,
+        "requests": 238,
+        "accepted": 159,
+        "ar": 0.6680672268907563,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000014,
+        "requests": 240,
+        "accepted": 178,
+        "ar": 0.7416666666666667,
+        "ar_from_20": null
+      },
+      {
+        "seed": 10000015,
+        "requests": 248,
+        "accepted": 165,
+        "ar": 0.6653225806451613,
+        "ar_from_20": null
+      }
+    ],
+    "rollout_h1": {}
+  }
+}

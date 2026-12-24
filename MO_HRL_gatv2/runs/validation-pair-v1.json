@@ -1,0 +1,302 @@
+{
+  "dataset": "D:\\project3_final\\MO_HRL_gatv2\\datasets\\v1\\val_cogent_hard_r50.pt",
+  "dataset_sha256": "37f9fdc740069ca74e35e712d690733beaff9db3424737e4bfd0d804e66f1abb",
+  "topology": "D:\\project3_final\\MO_HRL_gatv2\\env\\data\\cogent_dense_hard.pt",
+  "slots": 50,
+  "rate": 50,
+  "test_seeds": [
+    10000000
+  ],
+  "baselines": {
+    "fifo-delay": {
+      "episodes": [
+        {
+          "seed": 10000000,
+          "requests": 2537,
+          "accepted": 821,
+          "requests_from_20": 1512,
+          "accepted_from_20": 474,
+          "ar": 0.3236105636578636,
+          "ar_from_20": 0.3134920634920635
+        }
+      ],
+      "requests": 2537,
+      "accepted": 821,
+      "ar": 0.3236105636578636,
+      "requests_from_20": 1512,
+      "accepted_from_20": 474,
+      "ar_from_20": 0.3134920634920635
+    },
+    "fifo-balance": {
+      "episodes": [
+        {
+          "seed": 10000000,
+          "requests": 2537,
+          "accepted": 914,
+          "requests_from_20": 1512,
+          "accepted_from_20": 512,
+          "ar": 0.3602680331099724,
+          "ar_from_20": 0.3386243386243386
+        }
+      ],
+      "requests": 2537,
+      "accepted": 914,
+      "ar": 0.3602680331099724,
+      "requests_from_20": 1512,
+      "accepted_from_20": 512,
+      "ar_from_20": 0.3386243386243386
+    },
+    "small-delay": {
+      "episodes": [
+        {
+          "seed": 10000000,
+          "requests": 2537,
+          "accepted": 1107,
+          "requests_from_20": 1512,
+          "accepted_from_20": 645,
+          "ar": 0.436342136381553,
+          "ar_from_20": 0.42658730158730157
+        }
+      ],
+      "requests": 2537,
+      "accepted": 1107,
+      "ar": 0.436342136381553,
+      "requests_from_20": 1512,
+      "accepted_from_20": 645,
+      "ar_from_20": 0.42658730158730157
+    },
+    "small-balance": {
+      "episodes": [
+        {
+          "seed": 10000000,
+          "requests": 2537,
+          "accepted": 1167,
+          "requests_from_20": 1512,
+          "accepted_from_20": 687,
+          "ar": 0.4599921166732361,
+          "ar_from_20": 0.45436507936507936
+        }
+      ],
+      "requests": 2537,
+      "accepted": 1167,
+      "ar": 0.4599921166732361,
+      "requests_from_20": 1512,
+      "accepted_from_20": 687,
+      "ar_from_20": 0.45436507936507936
+    },
+    "small-delay-stop": {
+      "episodes": [
+        {
+          "seed": 10000000,
+          "requests": 2537,
+          "accepted": 1107,
+          "requests_from_20": 1512,
+          "accepted_from_20": 634,
+          "ar": 0.436342136381553,
+          "ar_from_20": 0.4193121693121693
+        }
+      ],
+      "requests": 2537,
+      "accepted": 1107,
+      "ar": 0.436342136381553,
+      "requests_from_20": 1512,
+      "accepted_from_20": 634,
+      "ar_from_20": 0.4193121693121693
+    },
+    "small-balance-stop": {
+      "episodes": [
+        {
+          "seed": 10000000,
+          "requests": 2537,
+          "accepted": 1249,
+          "requests_from_20": 1512,
+          "accepted_from_20": 718,
+          "ar": 0.492313756405203,
+          "ar_from_20": 0.4748677248677249
+        }
+      ],
+      "requests": 2537,
+      "accepted": 1249,
+      "ar": 0.492313756405203,
+      "requests_from_20": 1512,
+      "accepted_from_20": 718,
+      "ar_from_20": 0.4748677248677249
+    }
+  },
+  "runs": [
+    {
+      "checkpoint": "runs\\l1-validation-check\\best.pt",
+      "seed": 1,
+      "gamma": 1.0,
+      "delta_pp": {
+        "fifo-delay": 3.468663776113523,
+        "fifo-balance": -0.19708316909735624,
+        "small-delay": -7.804493496255416,
+        "small-balance": -10.169491525423723,
+        "small-delay-stop": -7.804493496255416,
+        "small-balance-stop": -13.401655498620412
+      },
+      "delta_from_20_pp": {
+        "fifo-delay": 2.314814814814814,
+        "fifo-balance": -0.1984126984126977,
+        "small-delay": -8.994708994708994,
+        "small-balance": -11.772486772486774,
+        "small-delay-stop": -8.267195767195767,
+        "small-balance-stop": -13.822751322751326
+      },
+      "paired": {
+        "fifo-delay": {
+          "ar": {
+            "by_seed_pp": {
+              "10000000": 3.468663776113523
+            },
+            "mean_pp": 3.468663776113523,
+            "se_pp": null
+          },
+          "ar_from_20": {
+            "by_seed_pp": {
+              "10000000": 2.314814814814814
+            },
+            "mean_pp": 2.314814814814814,
+            "se_pp": null
+          }
+        },
+        "fifo-balance": {
+          "ar": {
+            "by_seed_pp": {
+              "10000000": -0.19708316909735624
+            },
+            "mean_pp": -0.19708316909735624,
+            "se_pp": null
+          },
+          "ar_from_20": {
+            "by_seed_pp": {
+              "10000000": -0.1984126984126977
+            },
+            "mean_pp": -0.1984126984126977,
+            "se_pp": null
+          }
+        },
+        "small-delay": {
+          "ar": {
+            "by_seed_pp": {
+              "10000000": -7.804493496255416
+            },
+            "mean_pp": -7.804493496255416,
+            "se_pp": null
+          },
+          "ar_from_20": {
+            "by_seed_pp": {
+              "10000000": -8.994708994708994
+            },
+            "mean_pp": -8.994708994708994,
+            "se_pp": null
+          }
+        },
+        "small-balance": {
+          "ar": {
+            "by_seed_pp": {
+              "10000000": -10.169491525423723
+            },
+            "mean_pp": -10.169491525423723,
+            "se_pp": null
+          },
+          "ar_from_20": {
+            "by_seed_pp": {
+              "10000000": -11.772486772486774
+            },
+            "mean_pp": -11.772486772486774,
+            "se_pp": null
+          }
+        },
+        "small-delay-stop": {
+          "ar": {
+            "by_seed_pp": {
+              "10000000": -7.804493496255416
+            },
+            "mean_pp": -7.804493496255416,
+            "se_pp": null
+          },
+          "ar_from_20": {
+            "by_seed_pp": {
+              "10000000": -8.267195767195767
+            },
+            "mean_pp": -8.267195767195767,
+            "se_pp": null
+          }
+        },
+        "small-balance-stop": {
+          "ar": {
+            "by_seed_pp": {
+              "10000000": -13.401655498620412
+            },
+            "mean_pp": -13.401655498620412,
+            "se_pp": null
+          },
+          "ar_from_20": {
+            "by_seed_pp": {
+              "10000000": -13.822751322751326
+            },
+            "mean_pp": -13.822751322751326,
+            "se_pp": null
+          }
+        }
+      },
+      "requests_from_20": 1512,
+      "accepted_from_20": 509,
+      "ar_from_20": 0.33664021164021163,
+      "requests": 2537,
+      "accepted": 909,
+      "aborted": 1628,
+      "ar": 0.35829720141899885,
+      "std": null,
+      "cost_per_request": 8346.318486401262,
+      "cost_per_accepted": 23294.400440044003,
+      "delay_per_accepted": 13.11492282040704,
+      "episodes": [
+        {
+          "seed": 10000000,
+          "requests_from_20": 1512,
+          "accepted_from_20": 509,
+          "ar_from_20": 0.33664021164021163,
+          "requests": 2537,
+          "accepted": 909,
+          "aborted": 1628,
+          "ar": 0.35829720141899885,
+          "cost": 21174610.0,
+          "delay": 11921.46484375
+        }
+      ],
+      "dataset_sha256": "37f9fdc740069ca74e35e712d690733beaff9db3424737e4bfd0d804e66f1abb",
+      "events": {
+        "h_greedy": 1276,
+        "dp_low": 364,
+        "ll_actions": 4133,
+        "stop_greedy": 3,
+        "dp_high": 1235,
+        "dropped_slot_0": 23,
+        "dropped_slot_33": 1,
+        "dropped_slot_40": 5
+      },
+      "order": "learned",
+      "seconds": 42.25056339986622
+    }
+  ],
+  "by_gamma": {
+    "1.0": {
+      "mean_from_20": 0.33664021164021163,
+      "sd_from_20": null,
+      "mean": 0.35829720141899885,
+      "sd": null,
+      "delta_pp": {
+        "fifo-delay": 3.468663776113523,
+        "fifo-balance": -0.19708316909735624,
+        "small-delay": -7.804493496255416,
+        "small-balance": -10.169491525423723,
+        "small-delay-stop": -7.804493496255416,
+        "small-balance-stop": -13.401655498620412
+      }
+    }
+  },
+  "gamma_1_minus_095_pp": {}
+}
